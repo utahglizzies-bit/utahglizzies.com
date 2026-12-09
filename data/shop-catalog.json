@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-27T03:56:10.705Z",
+  "syncedAt": "2026-12-09T03:42:09.271Z",
   "products": [
     {
       "id": "10319716089913",
@@ -65,8 +65,8 @@
         "cat:jerseys",
         "hero-jersey"
       ],
-      "price": 105,
-      "priceHi": 105,
+      "price": 95,
+      "priceHi": 95,
       "soldOut": false,
       "badge": null,
       "isNew": true,
@@ -93,7 +93,7 @@
         "custom-jersey",
         "hero-jersey"
       ],
-      "price": 125,
+      "price": 115,
       "priceHi": 125,
       "soldOut": false,
       "badge": null,
@@ -112,7 +112,7 @@
       "card": "Mountain love, worn close to the heart with a zip down the middle.",
       "descHtml": "<p>Mountain love, worn close to the heart with a zip down the middle. The Glizzies crest — grizzly, glizzy, pond ice, and the Wasatch — on back. Grandma's house on the front. Embroidered Utah dogs on each sleeve so you're always locked and loaded with a double barrel.</p><p>Heavy-blend, cozy, and built for the walk from the parking lot to the rink in January.</p>",
       "noMeasure": false,
-      "img": "https://cdn.shopify.com/s/files/1/0805/0789/5865/files/unisex-heavy-blend-zip-hoodie-dark-chocolate-back-6b066fe7aa197.jpg?v=1795583998&width=640",
+      "img": "https://cdn.shopify.com/s/files/1/0805/0789/5865/files/unisex-heavy-blend-zip-hoodie-black-front-6b18cdd2261d6.jpg?v=1796787674&width=640",
       "cats": [
         "hoodies"
       ],
@@ -665,7 +665,7 @@
       "slug": "glizzies-hat",
       "name": "D1 Legends Utah Glizzies HC Hat",
       "card": "The official lid of Utah Glizzies HC. Cream crown, dark green corduroy brim, full embroidery.",
-      "descHtml": "<p>When your dome wants to feel the glory of living like a champion. The official lid of Utah Glizzies HC. Cream crown, dark green corduroy brim, full embroidery front to back, legend status under the brim.<br><br>One size fits most.</p>",
+      "descHtml": "<p>Expected to ship mid-December 2026. Shipping transit time is additional. This is an estimated shipping window, not a guaranteed delivery date.</p><p>When your dome wants to feel the glory of living like a champion. The official lid of Utah Glizzies HC. Cream crown, dark green corduroy brim, full embroidery front to back, legend status under the brim.<br><br>One size fits most.</p>",
       "noMeasure": false,
       "img": "assets/products/d1-legends-hat-thumb.jpg",
       "cats": [
@@ -674,8 +674,8 @@
       "tags": [
         "hero-hat"
       ],
-      "price": 40,
-      "priceHi": 40,
+      "price": 42,
+      "priceHi": 42,
       "soldOut": false,
       "badge": "Presale",
       "isNew": false,
