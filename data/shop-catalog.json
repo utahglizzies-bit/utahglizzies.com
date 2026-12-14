@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T04:20:53.839Z",
+  "syncedAt": "2026-12-14T19:27:10.333Z",
   "products": [
     {
       "id": "10319716089913",
@@ -144,8 +144,8 @@
         "cat:hats",
         "hero-hat"
       ],
-      "price": 42,
-      "priceHi": 42,
+      "price": 40,
+      "priceHi": 40,
       "soldOut": false,
       "badge": null,
       "isNew": true,
@@ -674,8 +674,8 @@
       "tags": [
         "hero-hat"
       ],
-      "price": 42,
-      "priceHi": 42,
+      "price": 40,
+      "priceHi": 40,
       "soldOut": false,
       "badge": "Presale",
       "isNew": false,
