@@ -1,4 +1,4 @@
-// cache-bust: 2026-11-18 third-place-game
+// cache-bust: 2026-12-17 winter-2027-schedule
 window.siteContent = {
   teamInfo: {
     name: "Utah Glizzies HC",
@@ -43,6 +43,20 @@ window.siteContent = {
     "Win or go home. Preferably win.",
   ],
   schedule: [
+    { date: "2027-01-09", displayDate: "Jan 9", time: "10:00 PM", opponent: "Wolves", label: "vs Wolves", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-01-23", displayDate: "Jan 23", time: "9:45 PM", opponent: "Ice Pak", label: "vs Ice Pak", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-01-30", displayDate: "Jan 30", time: "8:30 PM", opponent: "The Silver Bullets", label: "vs The Silver Bullets", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-02-06", displayDate: "Feb 6", time: "8:45 PM", opponent: "Fishwest", label: "vs Fishwest", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-02-20", displayDate: "Feb 20", time: "8:30 PM", opponent: "Puckaneers", label: "vs Puckaneers", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-02-27", displayDate: "Feb 27", time: "10:00 PM", opponent: "Buzzed Light Beers", label: "vs Buzzed Light Beers", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-03-06", displayDate: "Mar 6", time: "9:45 PM", opponent: "USEH", label: "vs USEH", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-03-13", displayDate: "Mar 13", time: "8:45 PM", opponent: "Wolves", label: "vs Wolves", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-03-20", displayDate: "Mar 20", time: "9:45 PM", opponent: "The Silver Bullets", label: "vs The Silver Bullets", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-03-27", displayDate: "Mar 27", time: "8:30 PM", opponent: "Ice Pak", label: "vs Ice Pak", rink: "Rink TBD", status: "upcoming" },
+    { date: "2027-04-03", displayDate: "Apr 3", time: "10:00 PM", opponent: "USEH", label: "vs USEH", rink: "Rink TBD", status: "upcoming" },
+  ],
+  scheduleArchive: {
+    "Fall 2026": [
     { date: "2026-07-29", displayDate: "Jul 29", time: "8:45 PM", opponent: "Salt Shakers", label: "@ Salt Shakers", rink: "South Rink", status: "final", result: "win", glizziesScore: 4, opponentScore: 0 },
     { date: "2026-08-05", displayDate: "Aug 5", time: "11:15 PM", opponent: "Gnarwhalers", label: "@ Gnarwhalers", rink: "South Rink", status: "final", result: "win", glizziesScore: 5, opponentScore: 3 },
     { date: "2026-08-13", displayDate: "Aug 13", time: "10:00 PM", opponent: "Zombonis", label: "vs Zombonis", rink: "South Rink", status: "final", result: "win", glizziesScore: 10, opponentScore: 0 },
@@ -59,7 +73,8 @@ window.siteContent = {
     { date: "2026-11-04", displayDate: "Nov 4", time: "10:00 PM", opponent: "Salties", label: "@ Salties", rink: "South Rink", status: "final", result: "win", glizziesScore: 3, opponentScore: 2, gameType: "Playoff" },
     { date: "2026-11-11", displayDate: "Nov 11", time: "—", opponent: "Zombonis", label: "vs Zombonis", rink: "South Rink", status: "final", result: "win", glizziesScore: 5, opponentScore: 1, gameType: "Playoff" },
     { date: "2026-11-18", displayDate: "Nov 18", time: "10:00 PM", opponent: "Gnarwhalers", label: "vs Gnarwhalers", rink: "South Rink", status: "final", result: "win", glizziesScore: 3, opponentScore: 2, overtime: true, gameType: "Third-Place Game" },
-  ],
+    ],
+  },
   lastGame: {
     opponent: "Gnarwhalers",
     glizziesScore: 3,
@@ -92,14 +107,14 @@ window.siteContent = {
     level: 0,
     label: "Season Complete — See You In January",
     reason: "Fall 2026 is in the books at 14-2-0. Five-0 in the playoff bracket, 3rd place finish, and the Raw Dog chain retired with GLIZ GOD — the inaugural winner from Fall 2026 got the OT GWG in the finale and keeps the chain forever. Captain A. FROMAN made the presentation on the ice. Next season starts the first week of January. Rest up, Glizzies.",
-    gameWeek: "Next season — first week of January 2027",
+    gameWeek: "Winter 2027 opener — Sat, Jan 9 vs Wolves, 10:00 PM",
     hypeGoal: 1000,
     hypeApiBase: "https://countapi.mileshilliard.com/api/v1",
     hypeApiKey: "utahglizzies-fall2026-finale",
     hypeStorageKey: "utah-glizzies-fall2026-finale-hype-clicks",
   },
   seasonStats: {
-    source: "Fall 2026 complete. Final record 14-2-0 (9-2 regular season, 5-0 playoffs), 3rd place. Chain retired with GLIZ GOD. Next season: first week of January.",
+    source: "Fall 2026 complete. Final record 14-2-0 (9-2 regular season, 5-0 playoffs), 3rd place. Chain retired with GLIZ GOD. Winter 2027 opens Sat, Jan 9 vs Wolves.",
     season: "Fall 2026",
     gamesPlayed: 16,
     wins: 14,
@@ -118,17 +133,17 @@ window.siteContent = {
     title: "Season Complete — Back In January",
     threatLevel: "Offseason: Grill Season",
     playerToWatch: "All of them. Rest up.",
-    opponent: "No one until January",
+    opponent: "Wolves (Jan 9 opener)",
     record: "Final Fall 2026: 14-2-0 (9-2 regular season, 5-0 playoffs). 3rd place. Raw Dog chain retired with GLIZ GOD.",
     storyline: "Fall 2026 closed with an OT game-winner from GLIZ GOD in the third-place game vs the Gnarwhalers. 3-2 final, chain retired on the ice by captain A. FROMAN. Finished 14-2-0 overall, 5-0 in the playoff bracket, 3rd place. Raw Dog chain stays with GLIZ GOD — the inaugural winner from Fall 2026 (first-ever competition goal, Sep 10 vs Steamers) gets to keep it permanently. Next season starts the first week of January. Until then: grill, lift, rest, hang.",
     opponentBreakdown: [
       ["Season", "Complete. Fall 2026 closed Nov 18 with a 3-2 OT W over Gnarwhalers in the third-place game."],
       ["Final record", "14-2-0 overall. 9-2 regular season. 5-0 in the playoff bracket. 3rd place finish."],
       ["Chain status", "Retired. Rests with GLIZ GOD, inaugural and final winner. Full circle."],
-      ["Next season", "First week of January 2027. Schedule drops closer to the date."],
+      ["Next season", "Winter 2027 schedule is out: 11 games, Jan 9 to Apr 3. Opener Sat, Jan 9 vs Wolves at 10:00 PM."],
     ],
     opponentStats: [
-      "No game scheduled until the first week of January 2027.",
+      "Winter 2027 opener: Sat, Jan 9 vs Wolves, 10:00 PM.",
       "Final record: 14-2-0 (9-2 regular, 5-0 playoffs). 76 GF / 24 GA (+52).",
       "Leading scorer: GLIZZIN' STEW with 17G.",
       "Top assists: DER WURST with 9A.",
@@ -139,7 +154,7 @@ window.siteContent = {
       "Grill something.",
       "Watch some NHL hockey (Winter Classic is coming to Utah).",
       "Follow the shop — Grandma's House is open.",
-      "See you the first week of January.",
+      "See you Jan 9 vs the Wolves.",
     ],
   },
     opponentChirps: [
